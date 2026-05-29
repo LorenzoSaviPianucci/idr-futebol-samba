@@ -18,5 +18,5 @@ Thiago Quevedo Facchinetti
 Victor Dias de Souza 
 3025202073
 
-Link do site: https://idr---inimigos-do-ritmo.web.app/?utm_source=chatgpt.com
+Link do site: https://idr---inimigos-do-ritmo.web.app
 Link do vídeo: https://youtu.be/rA-K2S6Ls4g?si=9yChFBfZ3ihzP_Vn
